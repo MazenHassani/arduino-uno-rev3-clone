@@ -13,6 +13,13 @@ This is a through-hole (TH) Arduino Uno Rev3 clone PCB design. The Uno R3 is bas
 - USB interface for programming and power
 - Standard Arduino shield headers
 
+## Preview
+
+### 3D PCB View
+![3D PCB](arduino_Uno_Rev3-02-TH-3d.png)
+
+### Schematic
+![Schematic](arduino_Uno_Rev3-02-TH-schematic.png)
 ## Design Files
 
 - `arduino_Uno_Rev3-02-TH.brd` - Eagle PCB board layout (through-hole version)
