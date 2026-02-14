@@ -1,0 +1,24 @@
+# Eagle backup files
+*.b#*
+*.s#*
+*.l#*
+
+# Eagle auto-generated files
+*.erc
+*.drc
+*.pro
+*.job
+*.gpi
+*.dri
+
+# CAM outputs (if you want to exclude Gerbers)
+# *.gbr
+# *.gbl
+# *.gtl
+# *.gbs
+# *.gts
+# *.gbo
+# *.gto
+# *.gm1
+# *.drl
+# *.txt
